@@ -1,0 +1,115 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[left=1.2cm, right=1.2cm, top=1.2cm, bottom=1.2cm]{geometry}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\titleformat{\section}{\bfseries\large}{}{0pt}{\uppercase}
+\titlespacing{\section}{0pt}{12pt}{6pt}
+
+\newcommand{\sectionrule}{\vspace{-4pt}\hrule\vspace{5pt}}
+
+\newcommand{\resumeItem}[1]{\item #1}
+
+\newcommand{\resumeSubheading}[3]{
+  \item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textit{#3} \\
+      \textit{\small #2} & \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0pt, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=12pt, label=\textbullet, itemsep=2pt, parsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+\begin{document}
+\raggedright
+
+% ─── CABEÇALHO ────────────────────────────────────────────────────────────────
+\begin{center}
+{\Huge \textbf{Seu Nome Completo}} \\[6pt]
+Cidade, Estado | seuemail@exemplo.com | (00) 00000-0000
+\end{center}
+
+% ─── RESUMO ───────────────────────────────────────────────────────────────────
+\section{Resumo}
+\sectionrule
+
+Escreva aqui um breve resumo profissional destacando sua área de atuação, anos de experiência e principais competências.
+
+% ─── EXPERIÊNCIA ──────────────────────────────────────────────────────────────
+\section{Experiência Profissional}
+\sectionrule
+
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Nome da Empresa}
+    {Cargo -- Departamento}
+    {Mês/AAAA -- Mês/AAAA}
+  \resumeItemListStart
+    \resumeItem{Descreva uma conquista ou responsabilidade relevante.}
+    \resumeItem{Descreva uma conquista ou responsabilidade relevante.}
+    \resumeItem{Descreva uma conquista ou responsabilidade relevante.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Nome da Empresa}
+    {Cargo -- Departamento}
+    {Mês/AAAA -- Mês/AAAA}
+  \resumeItemListStart
+    \resumeItem{Descreva uma conquista ou responsabilidade relevante.}
+    \resumeItem{Descreva uma conquista ou responsabilidade relevante.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+% ─── FORMAÇÃO ─────────────────────────────────────────────────────────────────
+\section{Formação Acadêmica}
+\sectionrule
+
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Nome da Instituição}
+    {Curso / Grau}
+    {Mês/AAAA -- Mês/AAAA (Cursando)}
+
+  \resumeSubheading
+    {Nome da Instituição}
+    {Curso / Grau}
+    {Mês/AAAA -- Mês/AAAA (Concluído)}
+
+\resumeSubHeadingListEnd
+
+% ─── HABILIDADES ──────────────────────────────────────────────────────────────
+\section{Habilidades}
+\sectionrule
+
+\textbf{Habilidade 1}: Descreva ferramentas e nível de proficiência.
+
+\textbf{Habilidade 2}: Descreva ferramentas e nível de proficiência.
+
+\textbf{Habilidade 3}: Descreva ferramentas e nível de proficiência.
+
+\textbf{Habilidade 4}: Descreva ferramentas e nível de proficiência.
+
+% ─── IDIOMAS ──────────────────────────────────────────────────────────────────
+\section{Idiomas}
+\sectionrule
+
+\textbf{Idioma} \textit{(Nível)}: Breve descrição do nível de proficiência.
+
+\end{document}
